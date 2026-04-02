@@ -1,0 +1,4 @@
+__pycache__
+panhandle_cam.*
+dataset
+examples/**/panhandle_cam.*
